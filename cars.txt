@@ -1,0 +1,11 @@
+101,Figo,Ford,SUV,Diesel,4,Available,2000
+102,Swift,Maruti,Hatchback,Petrol,4,Available,1500
+103,Civic,Honda,Sedan,Petrol,4,Available,2500
+104,Creta,Hyundai,SUV,Petrol,5,Available,3000
+105,EcoSport,Ford,SUV,Diesel,5,Available,2200
+106,Verna,Hyundai,Sedan,Diesel,4,Available,2800
+107,Tiago,Tata,Hatchback,Petrol,4,Rented,1600
+108,Freestyle,Ford,Hatchback,Petrol,4,Available,1700
+109,Altroz,Tata,Hatchback,Diesel,4,Available,1800
+110,Glanza,Toyota,Hatchback,Petrol,4,Available,1500
+111,Figo,Ford,Sedan,Petrol,5,Rented,3400
